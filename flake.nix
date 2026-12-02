@@ -27,9 +27,8 @@
     ];
   in {
     devShells.${system}.default = pkgs.mkShell {
-      name = "http-server";
-      buildInputs = with pkgs; [toolchain cargo-features-manager];
-      packages = with pkgs; [entr just];
+      name = "advent-of-code";
+      buildInputs = [toolchain];
       RUST_SRC_PATH = "${toolchain}/lib/rustlib/src/rust/library";
     };
     formatter.${system} = pkgs.alejandra;

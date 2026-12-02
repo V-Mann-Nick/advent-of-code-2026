@@ -22,12 +22,19 @@ pub fn main() -> Result<()> {
     let mut ids = frequencies.iter().collect::<Vec<_>>();
     ids.sort_by_key(|(_, v)| *v);
 
-    let mut product = 1;
+    let mut most_common_product = 1;
     for (k, _) in ids.iter().rev().take(3) {
-        product *= *k;
+        most_common_product *= *k;
     }
 
-    dbg!(product);
+    dbg!(most_common_product);
+
+    let mut least_common_product = 1;
+    for (k, _) in ids.iter().take(3) {
+        least_common_product *= *k;
+    }
+
+    dbg!(least_common_product);
 
     Ok(())
 }

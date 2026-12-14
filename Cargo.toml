@@ -11,5 +11,9 @@ path = "src/day1.rs"
 name = "day2"
 path = "src/day2.rs"
 
+[[bin]]
+name = "day5"
+path = "src/day5.rs"
+
 [dependencies]
 anyhow = "1.0.105"
